@@ -1,0 +1,9 @@
+# Supplemental CPU experiments, figures and report audit (Python 3.14.4).
+# To retrain the original networks use requirements.txt in a separate environment.
+numpy==2.5.3
+pandas==3.0.2
+scikit-learn==1.8.0
+scipy==1.18.1
+matplotlib==3.10.9
+threadpoolctl==3.6.0
+pillow==12.2.0

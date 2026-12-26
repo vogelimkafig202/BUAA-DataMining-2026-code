@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.csv text eol=lf
+report/styles/* -text
+report/bib/*.bst -text
